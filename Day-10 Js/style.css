@@ -1,0 +1,67 @@
+#dragBox { 
+width: 100px; 
+height: 100px; 
+background-color: blue; 
+color: white; 
+display: flex; 
+align-items: center; 
+justify-content: center; 
+cursor: grab; 
+position: absolute; 
+top: 60px; 
+left: 50px; 
+} 
+#dropZone { 
+width: 200px; 
+height: 200px; 
+border: 2px dashed black; 
+display: flex; align-items: center; 
+justify-content: center; 
+margin-top: 150px; 
+text-align: center; 
+}
+
+input {
+      padding: 0.5rem;
+      font-size: 1.2rem;
+      width: 300px;
+    }
+    .output {
+      margin-top: 1rem;
+    }
+    .output p {
+      margin: 0.5rem 0;
+    }
+    .key-list {
+      margin-top: 0.5rem;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      min-height: 50px;
+      background: #f9f9f9;
+    }
+
+    /* mp-1 */
+
+     button {
+      padding: 0.6rem 1.2rem;
+      font-size: 1rem;
+      margin: 0.5rem;
+      cursor: pointer;
+    }
+    #countDisplay {
+      font-size: 2rem;
+      margin-top: 1rem;
+    }
+
+    /* mp-2 */
+     #input[type="file"] {
+      margin-bottom: 1rem;
+    }
+    #preview {
+      max-width: 300px;
+      max-height: 300px;
+      display: block;
+      margin-top: 1rem;
+      border: 1px solid #ccc;
+      padding: 0.5rem;
+    }

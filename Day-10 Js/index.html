@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Drag the Box into the Drop Zone</h2> 
+<div id="dragBox" draggable="true">Drag Me</div> 
+<div id="dropZone">Drop Here</div> <hr>
+
+<!-- smp-2 -->
+
+  <h2>Real-Time Key Press Tracker</h2>
+  <input type="text" id="keyInput" placeholder="Type something..." autofocus />
+
+  <div class="output">
+    <p><strong>Last Key Pressed:</strong> <span id="lastKey">None</span></p>
+    <p><strong>All Keys Pressed:</strong></p>
+    <div class="key-list" id="keyList"></div>
+  </div><hr>
+
+<!-- mp-1 -->
+
+  <h2>Button Click Counter</h2>
+  <button id="clickBtn">Click Me</button>
+  <button id="resetBtn">Reset</button>
+
+  <div id="countDisplay">Count: 0</div>
+  <hr>
+
+  <!-- mp-2 -->
+
+  <h2>Image Preview Before Upload</h2>
+  <input type="file" id="imageInput" accept="image/*" />
+  <img id="preview" src="" alt="Image Preview" />
+
+<script src="function.js"></script>
+</body>
+</html>
